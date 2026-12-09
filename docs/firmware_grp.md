@@ -1846,7 +1846,11 @@
 |micropython |v1.30-La|frozen  |rp2|SPARKFUN_XRP_CONTROLLER|22|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/SPARKFUN_XRP_CONTROLLER](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/SPARKFUN_XRP_CONTROLLER)
 |micropython |v1.30-La|frozen  |rp2|SPARKFUN_XRP_CONTROLLER_BETA|22|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/SPARKFUN_XRP_CONTROLLER_BETA](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/SPARKFUN_XRP_CONTROLLER_BETA)
 |micropython |v1.30-La|frozen  |rp2|W5100S_EVB_PICO|13|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W5100S_EVB_PICO](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W5100S_EVB_PICO)
+|micropython |v1.30-La|frozen  |rp2|W5100S_EVB_PICO2|13|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W5100S_EVB_PICO2](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W5100S_EVB_PICO2)
 |micropython |v1.30-La|frozen  |rp2|W5500_EVB_PICO|13|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W5500_EVB_PICO](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W5500_EVB_PICO)
+|micropython |v1.30-La|frozen  |rp2|W5500_EVB_PICO2|13|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W5500_EVB_PICO2](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W5500_EVB_PICO2)
+|micropython |v1.30-La|frozen  |rp2|W6100_EVB_PICO|13|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W6100_EVB_PICO](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W6100_EVB_PICO)
+|micropython |v1.30-La|frozen  |rp2|W6100_EVB_PICO2|13|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W6100_EVB_PICO2](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W6100_EVB_PICO2)
 |micropython |v1.30-La|frozen  |rp2|WEACTSTUDIO|7|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/WEACTSTUDIO](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/WEACTSTUDIO)
 |micropython |v1.30-La|frozen  |rp2|WEACTSTUDIO_RP2350B_CORE|7|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/WEACTSTUDIO_RP2350B_CORE](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/WEACTSTUDIO_RP2350B_CORE)
 |micropython |v1.30-La|frozen  |samd|GENERIC|1|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/samd/GENERIC](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/samd/GENERIC)
@@ -1943,4 +1947,4 @@
 
 ## Metrics
 
-Total stub modules:  38275
+Total stub modules:  38327

@@ -1853,7 +1853,11 @@ This page provides an overview of all collected and generated module stubs by ty
 |frozen| micropython| v1.30-Latest| rp2| SPARKFUN_XRP_CONTROLLER| 22| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/SPARKFUN_XRP_CONTROLLER](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/SPARKFUN_XRP_CONTROLLER)
 |frozen| micropython| v1.30-Latest| rp2| SPARKFUN_XRP_CONTROLLER_BETA| 22| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/SPARKFUN_XRP_CONTROLLER_BETA](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/SPARKFUN_XRP_CONTROLLER_BETA)
 |frozen| micropython| v1.30-Latest| rp2| W5100S_EVB_PICO| 13| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W5100S_EVB_PICO](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W5100S_EVB_PICO)
+|frozen| micropython| v1.30-Latest| rp2| W5100S_EVB_PICO2| 13| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W5100S_EVB_PICO2](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W5100S_EVB_PICO2)
 |frozen| micropython| v1.30-Latest| rp2| W5500_EVB_PICO| 13| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W5500_EVB_PICO](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W5500_EVB_PICO)
+|frozen| micropython| v1.30-Latest| rp2| W5500_EVB_PICO2| 13| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W5500_EVB_PICO2](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W5500_EVB_PICO2)
+|frozen| micropython| v1.30-Latest| rp2| W6100_EVB_PICO| 13| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W6100_EVB_PICO](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W6100_EVB_PICO)
+|frozen| micropython| v1.30-Latest| rp2| W6100_EVB_PICO2| 13| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/W6100_EVB_PICO2](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/W6100_EVB_PICO2)
 |frozen| micropython| v1.30-Latest| rp2| WEACTSTUDIO| 7| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/WEACTSTUDIO](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/WEACTSTUDIO)
 |frozen| micropython| v1.30-Latest| rp2| WEACTSTUDIO_RP2350B_CORE| 7| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/rp2/WEACTSTUDIO_RP2350B_CORE](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/rp2/WEACTSTUDIO_RP2350B_CORE)
 |frozen| micropython| v1.30-Latest| samd| GENERIC| 1| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/samd/GENERIC](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/samd/GENERIC)
@@ -1907,4 +1911,4 @@ This page provides an overview of all collected and generated module stubs by ty
 |library| ulab| -| -| generic| 9| 1.3.7|[stubs/micropython-ulab](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-ulab)
 
 
-Total modules  38275
+Total modules  38327
