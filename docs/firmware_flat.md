@@ -1834,7 +1834,7 @@ This page provides an overview of all collected and generated module stubs by ty
 |frozen| micropython| v1.30-Latest| mimxrt| TEENSY41| 11| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/mimxrt/TEENSY41](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/mimxrt/TEENSY41)
 |frozen| micropython| v1.30-Latest| nrf| ARDUINO_NANO_33_BLE_SENSE| 8| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/nrf/ARDUINO_NANO_33_BLE_SENSE](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/nrf/ARDUINO_NANO_33_BLE_SENSE)
 |frozen| micropython| v1.30-Latest| nrf| GENERIC| 1| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/nrf/GENERIC](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/nrf/GENERIC)
-|frozen| micropython| v1.30-Latest| psoc-edge| GENERIC| 1| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/psoc-edge/GENERIC](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/psoc-edge/GENERIC)
+|frozen| micropython| v1.30-Latest| psoc-edge| GENERIC| 2| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/psoc-edge/GENERIC](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/psoc-edge/GENERIC)
 |frozen| micropython| v1.30-Latest| renesas-ra| ARDUINO_PORTENTA_C33| 29| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/renesas-ra/ARDUINO_PORTENTA_C33](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/renesas-ra/ARDUINO_PORTENTA_C33)
 |frozen| micropython| v1.30-Latest| renesas-ra| EK_RA4M1| 1| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/renesas-ra/EK_RA4M1](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/renesas-ra/EK_RA4M1)
 |frozen| micropython| v1.30-Latest| renesas-ra| GENERIC| 2| 1.29.1|[stubs/micropython-v1_30_0_preview-frozen/renesas-ra/GENERIC](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/renesas-ra/GENERIC)
@@ -1911,4 +1911,4 @@ This page provides an overview of all collected and generated module stubs by ty
 |library| ulab| -| -| generic| 9| 1.3.7|[stubs/micropython-ulab](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-ulab)
 
 
-Total modules  38327
+Total modules  38328

@@ -1827,7 +1827,7 @@
 |micropython |v1.30-La|frozen  |mimxrt|TEENSY41|11|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/mimxrt/TEENSY41](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/mimxrt/TEENSY41)
 |micropython |v1.30-La|frozen  |nrf|ARDUINO_NANO_33_BLE_SENSE|8|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/nrf/ARDUINO_NANO_33_BLE_SENSE](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/nrf/ARDUINO_NANO_33_BLE_SENSE)
 |micropython |v1.30-La|frozen  |nrf|GENERIC|1|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/nrf/GENERIC](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/nrf/GENERIC)
-|micropython |v1.30-La|frozen  |psoc-edge|GENERIC|1|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/psoc-edge/GENERIC](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/psoc-edge/GENERIC)
+|micropython |v1.30-La|frozen  |psoc-edge|GENERIC|2|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/psoc-edge/GENERIC](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/psoc-edge/GENERIC)
 |micropython |v1.30-La|frozen  |renesas-ra|ARDUINO_PORTENTA_C33|29|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/renesas-ra/ARDUINO_PORTENTA_C33](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/renesas-ra/ARDUINO_PORTENTA_C33)
 |micropython |v1.30-La|frozen  |renesas-ra|EK_RA4M1|1|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/renesas-ra/EK_RA4M1](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/renesas-ra/EK_RA4M1)
 |micropython |v1.30-La|frozen  |renesas-ra|GENERIC|2|1.29.1|[stubs/micropython-v1_30_0_preview-frozen/renesas-ra/GENERIC](https://github.com/Josverl/micropython-stubs/tree/main/stubs/micropython-v1_30_0_preview-frozen/renesas-ra/GENERIC)
@@ -1947,4 +1947,4 @@
 
 ## Metrics
 
-Total stub modules:  38327
+Total stub modules:  38328
