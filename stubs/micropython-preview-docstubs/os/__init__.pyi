@@ -30,13 +30,13 @@ class VfsLfs1:
     """
     See `vfs.VfsLfs1`.
     """
-    def __init__(self, block_dev, readsize=32, progsize=32, lookahead=32) -> None: ...
+    def __init__(self, block_dev, /, *, readsize=32, progsize=32, lookahead=32) -> None: ...
 
 class VfsLfs2:
     """
     See `vfs.VfsLfs2`.
     """
-    def __init__(self, block_dev, readsize=32, progsize=32, lookahead=32, mtime=True) -> None: ...
+    def __init__(self, block_dev, /, *, readsize=32, progsize=32, lookahead=32, mtime=True) -> None: ...
 
 class VfsPosix:
     """
@@ -204,7 +204,7 @@ def dupterm_notify(obj_in, /) -> Incomplete:
     """
     ...
 
-def mount(fsobj, mount_point, *, readonly=False) -> Incomplete:
+def mount(fsobj, mount_point, /, *, readonly=False) -> Incomplete:
     """
     See `vfs.mount`.
     """

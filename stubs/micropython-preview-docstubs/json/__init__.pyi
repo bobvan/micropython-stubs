@@ -16,17 +16,19 @@ from __future__ import annotations
 from _typeshed import Incomplete
 from typing_extensions import Awaitable, TypeAlias, TypeVar
 
-def dump(obj, stream, separators=None) -> Incomplete:
+def dump(obj, stream, /, *, separators=None) -> Incomplete:
     """
     Serialise *obj* to a JSON string, writing it to the given *stream*.
 
     If specified, separators should be an ``(item_separator, key_separator)``
     tuple. The default is ``(', ', ': ')``. To get the most compact JSON
     representation, you should specify ``(',', ':')`` to eliminate whitespace.
+    The *separators* keyword argument is only available if the port/build
+    supports ``MICROPY_PY_JSON_SEPARATORS``.
     """
     ...
 
-def dumps(obj, separators=None) -> str:
+def dumps(obj, /, *, separators=None) -> str:
     """
     Return *obj* represented as a JSON string.
 

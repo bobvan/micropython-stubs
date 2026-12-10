@@ -20,6 +20,10 @@
         {
             "file": "_boot.py",
             "module": "_boot"
+        },
+        {
+            "file": "neopixel.py",
+            "module": "neopixel"
         }
     ]
 }

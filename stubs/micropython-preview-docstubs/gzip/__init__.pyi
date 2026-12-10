@@ -42,24 +42,23 @@ class GzipFile:
     (including :class:`io.BytesIO`). It is itself a stream and implements the
     standard read/readinto/write/close methods.
 
-    When the *mode* argument is ``"rb"``, reads from the GzipFile instance will
-    decompress the data in the underlying stream and return decompressed data.
+    Reads from the GzipFile instance will decompress the data in the
+    underlying stream and return decompressed data.
 
-    If compression support is enabled then the *mode* argument can be set to
-    ``"wb"``, and writes to the GzipFile instance will be compressed and written
-    to the underlying stream.
+    If compression support is enabled, writes to the GzipFile instance will
+    be compressed and written to the underlying stream.
 
     By default the GzipFile class will read and write data using the gzip file
     format, including a header and footer with checksum and a window size of 512
     bytes.
 
     The **file**, **compresslevel**, and **mtime** arguments are not
-    supported. **fileobj** and **mode** must always be specified as keyword
-    arguments.
+    supported. There is no **mode** argument; the GzipFile instance supports
+    both reading and writing, depending on how it is used.
     """
-    def __init__(self, *, fileobj, mode) -> None: ...
+    def __init__(self, fileobj) -> None: ...
 
-def open(filename, mode, /) -> Incomplete:
+def open(filename, /, mode="rb") -> Incomplete:
     """
     Wrapper around built-in :func:`open` returning a GzipFile instance.
     """
