@@ -43,6 +43,7 @@ def asm_pio(
     push_thresh=32,
     pull_thresh=32,
     fifo_join=PIO.JOIN_NONE,
+    origin=-1,
 ) -> Incomplete:
     """
     Assemble a PIO program.
@@ -79,6 +80,8 @@ def asm_pio(
     - *fifo_join* configures whether the 4-word TX and RX FIFOs should be
       combined into a single 8-word FIFO for one direction only. The options
       are `PIO.JOIN_NONE`, `PIO.JOIN_RX` and `PIO.JOIN_TX`.
+    - *origin* provides an optional offset for this program into the PIO memory
+      block
     """
     ...
 
