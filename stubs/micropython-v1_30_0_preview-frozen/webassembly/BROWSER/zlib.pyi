@@ -39,7 +39,7 @@ from typing_extensions import Awaitable, TypeAlias, TypeVar
 _MAX_WBITS: int
 
 def _decode_wbits(wbits, decompress): ...
-def compress(data, wbits=...) -> Incomplete:
+def compress(data, /, wbits=...) -> Incomplete:
     """
     Compresses *data* into a bytes object.
 
@@ -69,7 +69,7 @@ def compress(data, wbits=...) -> Incomplete:
     """
     ...
 
-def decompress(data, wbits=...) -> Incomplete:
+def decompress(data, /, wbits=...) -> Incomplete:
     """
     Decompresses *data* into a bytes object.
 

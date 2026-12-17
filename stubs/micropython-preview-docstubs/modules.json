@@ -8,7 +8,7 @@
         "firmware": "micropython-preview",
         "nodename": "micropython",
         "version": "preview",
-        "release": "v1.30.0-preview-477-g52a96d352",
+        "release": "v1.30.0-preview-494-ga0f9b4cbb",
         "sysname": "micropython"
     },
     "stubber": {
