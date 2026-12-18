@@ -13,17 +13,13 @@
         "board": "GENERIC"
     },
     "stubber": {
-        "version": "1.29.1",
+        "version": "1.29.3",
         "stubtype": "frozen"
     },
     "modules": [
         {
             "file": "_boot.py",
             "module": "_boot"
-        },
-        {
-            "file": "neopixel.py",
-            "module": "neopixel"
         }
     ]
 }

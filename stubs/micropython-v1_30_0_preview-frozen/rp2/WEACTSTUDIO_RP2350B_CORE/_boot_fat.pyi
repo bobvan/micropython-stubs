@@ -1,2 +1,4 @@
 # Micropython v1.30.0-preview frozen stubs
-def init() -> None: ...
+from _typeshed import Incomplete
+
+bdev: Incomplete

@@ -1,20 +1,16 @@
 # Micropython v1.30.0-preview frozen stubs
-def init():
-    import rp2
-    import vfs
+import machine
+import rp2
+import vfs
 
-    # The flash requires the programming size to be aligned to 256 bytes.
-    progsize = 256
+# Try to mount the filesystem, and format the flash if it doesn't exist.
+# Note: the flash requires the programming size to be aligned to 256 bytes.
+bdev = rp2.Flash()
+try:
+    fs = vfs.VfsLfs2(bdev, progsize=256)
+except:
+    vfs.VfsLfs2.mkfs(bdev, progsize=256)
+    fs = vfs.VfsLfs2(bdev, progsize=256)
+vfs.mount(fs, "/")
 
-    # Try to mount the filesystem, and format the flash if it doesn't exist.
-    bdev = rp2.Flash()
-    try:
-        fs = vfs.VfsLfs2(bdev, progsize=progsize)
-    except:
-        vfs.VfsLfs2.mkfs(bdev, progsize=progsize)
-        fs = vfs.VfsLfs2(bdev, progsize=progsize)
-    vfs.mount(fs, "/")
-
-
-init()
-del init
+del vfs, bdev, fs
