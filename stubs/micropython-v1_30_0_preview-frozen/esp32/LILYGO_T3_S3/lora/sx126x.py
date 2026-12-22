@@ -67,7 +67,7 @@ _STATUS_CMD_ERROR = 0x4
 _STATUS_CMD_EXEC_FAIL = 0x5
 _STATUS_CMD_TX_COMPLETE = 0x6
 
-_CFG_SF_MIN = 6  # inclusive
+_CFG_SF_MIN = 5  # inclusive
 _CFG_SF_MAX = 12  # inclusive
 
 _IRQ_TX_DONE = 1 << 0
