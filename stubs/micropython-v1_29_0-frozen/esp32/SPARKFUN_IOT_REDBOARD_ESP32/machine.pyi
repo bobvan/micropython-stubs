@@ -60,7 +60,7 @@ class _CounterBase:
     def deinit(self) -> None: ...
     def value(self, value=None): ...
 
-class Counter:
+class Counter(_CounterBase):
     """
     Returns the singleton Counter object for the the given *id*. Values of *id*
     depend on a particular port and its hardware. Values 0, 1, etc. are commonly
@@ -87,7 +87,7 @@ class Counter:
     IRQ_ROLL_UNDER: Incomplete
     def _configure(self, src, edge=..., direction=...) -> None: ...
 
-class Encoder:
+class Encoder(_CounterBase):
     """
     Returns the singleton Encoder object for the the given *id*. Values of *id*
     depend on a particular port and its hardware. Values 0, 1, etc. are commonly

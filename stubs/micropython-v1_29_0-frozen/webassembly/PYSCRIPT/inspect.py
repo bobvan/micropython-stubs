@@ -5,7 +5,7 @@ import sys
 _g = lambda: (yield)
 
 # Closure type.
-_ct = type((lambda x: (lambda: x))(None))
+_ct = type((lambda x: lambda: x)(None))
 
 
 def getmembers(obj, pred=None):
