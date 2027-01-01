@@ -13,7 +13,7 @@
         "board": "LILYGO_T3_S3"
     },
     "stubber": {
-        "version": "1.30.1",
+        "version": "1.30.2",
         "stubtype": "frozen"
     },
     "modules": [
